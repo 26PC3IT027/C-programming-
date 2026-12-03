@@ -1,2 +1,6 @@
-# C-programming-
-My beginner C programming practice 
+#include<stdio.h>
+int main(){
+printf("Hello Github!");
+return 0;
+}
+
